@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cor de fundo: Preto com 85% de opacidade (D9) -->
+    <solid android:color="#D9121212" />
+
+    <!-- Borda: Branca com 20% de opacidade (33) e 1 pixel de espessura -->
+    <stroke android:width="1dp" android:color="#33FFFFFF" />
+
+    <!-- Quinas quase retas, apenas 4dp de curva para não ficar afiado demais -->
+    <corners android:radius="4dp" />
+</shape>
